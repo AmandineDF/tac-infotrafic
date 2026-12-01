@@ -45,5 +45,20 @@
         "routes": [
             "T2"
         ]
+    },
+    {
+        "title": "Trafic dense – Ligne 7",
+        "description": "Trafic dense – ligne 7 Départ de 15h50 de Machilly gare est supprimé. Prochain départ à 16h20. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "MODIFIED_SERVICE",
+        "cause": "OTHER_CAUSE",
+        "active_periods": [
+            {
+                "start": 1796136300,
+                "end": 1796143500
+            }
+        ],
+        "routes": [
+            "7"
+        ]
     }
 ]
