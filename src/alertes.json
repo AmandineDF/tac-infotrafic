@@ -16,6 +16,21 @@
         ]
     },
     {
+        "title": "Incident d'exploitation – retard à prévoir",
+        "description": "Incident d'exploitation – retard ligne 5 au départ de Bonne à 14h33. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "SIGNIFICANT_DELAYS",
+        "cause": "OTHER_CAUSE",
+        "active_periods": [
+            {
+                "start": 1796218980,
+                "end": 1796223600
+            }
+        ],
+        "routes": [
+            "5"
+        ]
+    },
+    {
         "title": "L5-L6 : arrêt Collège La Géline non desservi",
         "description": "L5-L6 : arrêt Collège La Géline non desservi. Report à l'arrêt Chemin des Teppes jusqu'à nouvel ordre. Horaires : bit.ly/3vsl1Zo",
         "effect": "STOP_MOVED",
@@ -47,18 +62,18 @@
         ]
     },
     {
-        "title": "Trafic dense – Ligne 7",
-        "description": "Trafic dense – ligne 7 Départ de 15h50 de Machilly gare est supprimé. Prochain départ à 16h20. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "MODIFIED_SERVICE",
+        "title": "Incident d'exploitation – retard à prévoir",
+        "description": "Incident d'exploitation – retard ligne 8 au départ de Gaillard Fossard à 13h50. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "SIGNIFICANT_DELAYS",
         "cause": "OTHER_CAUSE",
         "active_periods": [
             {
-                "start": 1796136300,
-                "end": 1796143500
+                "start": 1796216160,
+                "end": 1796222700
             }
         ],
         "routes": [
-            "7"
+            "8"
         ]
     }
 ]
