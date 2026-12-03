@@ -1,5 +1,20 @@
 [
     {
+        "title": "Circulation dense – Arrêts non desservis",
+        "description": "Circulation dense – Ligne T2, départ de Gaillard Fossard à 16h15, arrêts de Annemasse Gare à Pres-des-Plans non desservis. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "REDUCED_SERVICE",
+        "cause": "OTHER_CAUSE",
+        "active_periods": [
+            {
+                "start": 1796314440,
+                "end": 1796321700
+            }
+        ],
+        "routes": [
+            "T2"
+        ]
+    },
+    {
         "title": "Arrêt Jean Monnet P+R déplacé.",
         "description": "Ligne 6 dir. Rte de Lucinges et 7 dir. Perrier-Aubrac : La montée et la dépose se fera à l'arrêt situé devant le Lycée. Jusqu'à nouvel avis.",
         "effect": "STOP_MOVED",
@@ -13,21 +28,6 @@
         "routes": [
             "6",
             "7"
-        ]
-    },
-    {
-        "title": "Incident d'exploitation – retard à prévoir",
-        "description": "Incident d'exploitation – retard ligne 5 au départ de Bonne à 14h33. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "SIGNIFICANT_DELAYS",
-        "cause": "OTHER_CAUSE",
-        "active_periods": [
-            {
-                "start": 1796218980,
-                "end": 1796223600
-            }
-        ],
-        "routes": [
-            "5"
         ]
     },
     {
@@ -62,18 +62,18 @@
         ]
     },
     {
-        "title": "Incident d'exploitation – retard à prévoir",
-        "description": "Incident d'exploitation – retard ligne 8 au départ de Gaillard Fossard à 13h50. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "SIGNIFICANT_DELAYS",
-        "cause": "OTHER_CAUSE",
+        "title": "Travaux –Arrêt La Rape non desservi",
+        "description": "Travaux – ligne 6 - arrêt La Rape non desservi dans les deux sens de circulation. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "MODIFIED_SERVICE",
+        "cause": "CONSTRUCTION",
         "active_periods": [
             {
-                "start": 1796216160,
-                "end": 1796222700
+                "start": 1796299560,
+                "end": 1796335200
             }
         ],
         "routes": [
-            "8"
+            "6"
         ]
     }
 ]
