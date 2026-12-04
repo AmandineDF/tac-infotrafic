@@ -16,6 +16,21 @@
         ]
     },
     {
+        "title": "Gêne à la circulation – retard à prévoir",
+        "description": "Gêne à la circulation – retard ligne 4 départ 18h40 de Gare Annemasse. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "SIGNIFICANT_DELAYS",
+        "cause": "OTHER_CAUSE",
+        "active_periods": [
+            {
+                "start": 1796404560,
+                "end": 1796414400
+            }
+        ],
+        "routes": [
+            "4"
+        ]
+    },
+    {
         "title": "L5-L6 : arrêt Collège La Géline non desservi",
         "description": "L5-L6 : arrêt Collège La Géline non desservi. Report à l'arrêt Chemin des Teppes jusqu'à nouvel ordre. Horaires : bit.ly/3vsl1Zo",
         "effect": "STOP_MOVED",
@@ -44,6 +59,48 @@
         ],
         "routes": [
             "T2"
+        ]
+    },
+    {
+        "title": "Déviation – Ligne T2",
+        "description": "Déviation Ligne T2 Arrêts Chatelaine et C. Jacques Prévert non desservis du 07/12 au 11/12. Arrêt de report : Gaillard Eglise et Rue d'Arves.",
+        "effect": "DETOUR",
+        "cause": "CONSTRUCTION",
+        "active_periods": [
+            {
+                "start": 1796613300,
+                "end": 1797029100
+            }
+        ],
+        "routes": [
+            "T2"
+        ]
+    },
+    {
+        "title": "Circulation dense – retard à prévoir",
+        "description": "Circulation dense – retard à prévoir sur toutes les lignes du réseau. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "SIGNIFICANT_DELAYS",
+        "cause": "OTHER_CAUSE",
+        "active_periods": [
+            {
+                "start": 1796398620,
+                "end": 1796412600
+            }
+        ],
+        "routes": [
+            "S11",
+            "S31",
+            "S32",
+            "S41",
+            "S42",
+            "S43",
+            "T1",
+            "T2",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
         ]
     }
 ]
