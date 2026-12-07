@@ -1,5 +1,20 @@
 [
     {
+        "title": "Déviation  – Ligne T1",
+        "description": "Déviation Ligne T1 Arrêt Ville la Grand Eglise non desservi en direction d'Altéa P+R le 08/12 à partir de 14h30. Arrêt de report : Leon Bourgeois.",
+        "effect": "DETOUR",
+        "cause": "CONSTRUCTION",
+        "active_periods": [
+            {
+                "start": 1796736600,
+                "end": 1796767200
+            }
+        ],
+        "routes": [
+            "T1"
+        ]
+    },
+    {
         "title": "Arrêt Jean Monnet P+R déplacé.",
         "description": "Ligne 6 dir. Rte de Lucinges et 7 dir. Perrier-Aubrac : La montée et la dépose se fera à l'arrêt situé devant le Lycée. Jusqu'à nouvel avis.",
         "effect": "STOP_MOVED",
@@ -13,6 +28,36 @@
         "routes": [
             "6",
             "7"
+        ]
+    },
+    {
+        "title": "Déviation  – Ligne 8",
+        "description": "Déviation Ligne 8 Arrêt Ville la Grand Eglise non desservi le 08/12 à partir de 14h30. Arrêt de report : Pont Neuf",
+        "effect": "DETOUR",
+        "cause": "CONSTRUCTION",
+        "active_periods": [
+            {
+                "start": 1796736600,
+                "end": 1796769900
+            }
+        ],
+        "routes": [
+            "8"
+        ]
+    },
+    {
+        "title": "Déviation ligne 8  – Arrêt Chatelaine non desservi ",
+        "description": "Déviation ligne 8 Arrêt Chatelaine non desservi en direction de Vetraz Monthoux du 07/12 au 11/12. Arrêt de report : Gaillard Eglise",
+        "effect": "DETOUR",
+        "cause": "CONSTRUCTION",
+        "active_periods": [
+            {
+                "start": 1796659800,
+                "end": 1797029100
+            }
+        ],
+        "routes": [
+            "8"
         ]
     },
     {
@@ -48,12 +93,27 @@
     },
     {
         "title": "Déviation – Ligne T2",
-        "description": "Déviation Ligne T2 Arrêts Chatelaine et C. Jacques Prévert non desservis du 07/12 au 11/12. Arrêt de report : Gaillard Eglise et Rue d'Arves.",
+        "description": "Déviation Ligne T2 Arrêts Collège Jacques Prévert non desservi en direction de Gaillard Fossard du 07/12 au 11/12. Arrêt de report : Rue d'Arves.",
         "effect": "DETOUR",
         "cause": "CONSTRUCTION",
         "active_periods": [
             {
                 "start": 1796613300,
+                "end": 1797029100
+            }
+        ],
+        "routes": [
+            "T2"
+        ]
+    },
+    {
+        "title": "Déviation ligne T2",
+        "description": "Déviation ligne T2  Arrêt Chatelaine non desservi en direction de Gaillard Fossard du 07/12 au 11/12. Arrêt de report : Gaillard Eglise",
+        "effect": "DETOUR",
+        "cause": "CONSTRUCTION",
+        "active_periods": [
+            {
+                "start": 1796659500,
                 "end": 1797029100
             }
         ],
