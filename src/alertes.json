@@ -107,51 +107,6 @@
         ]
     },
     {
-        "title": "L4 départ 6h42 St Julien Terminus à Pl des Marchés ",
-        "description": "L4 6h42 de St Julien, Terminus à Place des Marchés : Lycée Glières/Verdun/Léman/J. Monnet P+R non desservis. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "MODIFIED_SERVICE",
-        "cause": "OTHER_CAUSE",
-        "active_periods": [
-            {
-                "start": 1796711700,
-                "end": 1796718600
-            }
-        ],
-        "routes": [
-            "4"
-        ]
-    },
-    {
-        "title": "Ligne 6 - Retard à prévoir",
-        "description": "Incident véhicule - Départ 7h50 de Lossy Place est retardé. ",
-        "effect": "SIGNIFICANT_DELAYS",
-        "cause": "TECHNICAL_PROBLEM",
-        "active_periods": [
-            {
-                "start": 1796712360,
-                "end": 1796715900
-            }
-        ],
-        "routes": [
-            "6"
-        ]
-    },
-    {
-        "title": "Incident exploitation – T2 7h17 Gaillard Fossard : +10 min",
-        "description": "Incident d'exploitation – T2 7h17 de Gaillard Fossard : retard à prévoir de 10 min environ. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "SIGNIFICANT_DELAYS",
-        "cause": "OTHER_CAUSE",
-        "active_periods": [
-            {
-                "start": 1796709420,
-                "end": 1796716800
-            }
-        ],
-        "routes": [
-            "T2"
-        ]
-    },
-    {
         "title": "Déviation ligne T2",
         "description": "Déviation ligne T2  Arrêt Chatelaine non desservi en direction de Gaillard Fossard du 07/12 au 11/12. Arrêt de report : Gaillard Eglise",
         "effect": "DETOUR",
