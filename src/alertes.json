@@ -1,20 +1,5 @@
 [
     {
-        "title": "Déviation  – Ligne T1",
-        "description": "Déviation Ligne T1 Arrêt Ville la Grand Eglise non desservi en direction d'Altéa P+R le 08/12 à partir de 14h30. Arrêt de report : Leon Bourgeois.",
-        "effect": "DETOUR",
-        "cause": "CONSTRUCTION",
-        "active_periods": [
-            {
-                "start": 1796736600,
-                "end": 1796767200
-            }
-        ],
-        "routes": [
-            "T1"
-        ]
-    },
-    {
         "title": "Arrêt Jean Monnet P+R déplacé.",
         "description": "Ligne 6 dir. Rte de Lucinges et 7 dir. Perrier-Aubrac : La montée et la dépose se fera à l'arrêt situé devant le Lycée. Jusqu'à nouvel avis.",
         "effect": "STOP_MOVED",
@@ -28,21 +13,6 @@
         "routes": [
             "6",
             "7"
-        ]
-    },
-    {
-        "title": "Déviation  – Ligne 8",
-        "description": "Déviation Ligne 8 Arrêt Ville la Grand Eglise non desservi le 08/12 à partir de 14h30. Arrêt de report : Pont Neuf",
-        "effect": "DETOUR",
-        "cause": "CONSTRUCTION",
-        "active_periods": [
-            {
-                "start": 1796736600,
-                "end": 1796769900
-            }
-        ],
-        "routes": [
-            "8"
         ]
     },
     {
