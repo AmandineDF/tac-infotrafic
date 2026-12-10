@@ -77,6 +77,21 @@
         ]
     },
     {
+        "title": "L8 de 6h52 Gaillard F. 10 min de retard",
+        "description": "L8 de 6h52 depuis Gaillard Fossard, Circulation dense – retard 10 min. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "SIGNIFICANT_DELAYS",
+        "cause": "OTHER_CAUSE",
+        "active_periods": [
+            {
+                "start": 1796882400,
+                "end": 1796889600
+            }
+        ],
+        "routes": [
+            "8"
+        ]
+    },
+    {
         "title": "Déviation ligne T2",
         "description": "Déviation ligne T2  Arrêt Chatelaine non desservi en direction de Gaillard Fossard du 07/12 au 11/12. Arrêt de report : Gaillard Eglise",
         "effect": "DETOUR",
