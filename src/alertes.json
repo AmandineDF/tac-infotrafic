@@ -1,5 +1,20 @@
 [
     {
+        "title": "Déviation pour travaux – République non desservi",
+        "description": "Déviation - L8 le lundi 14/12, l'arrêt République ne sera pas desservi de 8h45 à 15h30. Arrêt de report : Pont Neuf. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "DETOUR",
+        "cause": "CONSTRUCTION",
+        "active_periods": [
+            {
+                "start": 1797234300,
+                "end": 1797258600
+            }
+        ],
+        "routes": [
+            "8"
+        ]
+    },
+    {
         "title": "Arrêt Jean Monnet P+R déplacé.",
         "description": "Ligne 6 dir. Rte de Lucinges et 7 dir. Perrier-Aubrac : La montée et la dépose se fera à l'arrêt situé devant le Lycée. Jusqu'à nouvel avis.",
         "effect": "STOP_MOVED",
@@ -47,6 +62,21 @@
         ]
     },
     {
+        "title": "Déviation pour travaux – Ville la Grand Eglise non desservi",
+        "description": "Déviation - T1 le lundi 14/12, l'arrêt Ville la Grand Eglise ne sera pas desservi de 8h45 à 15h30. Arrêt de report : Leon Bourgeois. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "DETOUR",
+        "cause": "CONSTRUCTION",
+        "active_periods": [
+            {
+                "start": 1797234300,
+                "end": 1797258600
+            }
+        ],
+        "routes": [
+            "T1"
+        ]
+    },
+    {
         "title": "Travaux sur la ligne T2 - Arrêt Gaillard Mairie non desservi",
         "description": "Travaux - Ligne T2, arrêt Gaillard Mairie non desservi dans les deux sens de circulation jusqu'à nouvel avis. Arrêt de report : Feux-Follets.",
         "effect": "DETOUR",
@@ -77,14 +107,41 @@
         ]
     },
     {
-        "title": "L8 de 6h52 Gaillard F. 10 min de retard",
-        "description": "L8 de 6h52 depuis Gaillard Fossard, Circulation dense – retard 10 min. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "SIGNIFICANT_DELAYS",
-        "cause": "OTHER_CAUSE",
+        "title": "Incident technique – TAD-TPMR",
+        "description": "TAD-TPMR : Suite à un incident informatique, la prise de réservation est impossible jusqu'à nouvel ordre sur tous nos canaux. Plus d'infos à venir.",
+        "effect": "REDUCED_SERVICE",
+        "cause": "TECHNICAL_PROBLEM",
         "active_periods": [
             {
-                "start": 1796882400,
-                "end": 1796889600
+                "start": 1796926860,
+                "end": null
+            }
+        ],
+        "routes": [
+            "S11",
+            "S31",
+            "S32",
+            "S41",
+            "S42",
+            "S43",
+            "T1",
+            "T2",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+        ]
+    },
+    {
+        "title": "Déviation pour travaux – Ville la Grand Eglise non desservi",
+        "description": "Déviation - L8 le lundi 14/12, l'arrêt Ville la Grand Eglise ne sera pas desservi de 8h45 à 15h30. Arrêt de report : Pont Neuf. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "DETOUR",
+        "cause": "CONSTRUCTION",
+        "active_periods": [
+            {
+                "start": 1797234300,
+                "end": 1797258600
             }
         ],
         "routes": [
