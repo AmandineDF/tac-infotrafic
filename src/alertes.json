@@ -1,7 +1,22 @@
 [
     {
+        "title": "Déviation L4  – Arrêt Pont d'Etrembières non desservi ",
+        "description": "14/12 : travaux, l'arrêt Pont d'Étrembières non desservi de 13h30 à 15h00. Reports : Lycée Pro ou Maison Blanche. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "DETOUR",
+        "cause": "CONSTRUCTION",
+        "active_periods": [
+            {
+                "start": 1797251400,
+                "end": 1797256800
+            }
+        ],
+        "routes": [
+            "4"
+        ]
+    },
+    {
         "title": "Déviation pour travaux – République non desservi",
-        "description": "Déviation - L8 le lundi 14/12, l'arrêt République ne sera pas desservi de 8h45 à 15h30. Arrêt de report : Pont Neuf. Horaires en direct bit.ly/3vsl1Zo",
+        "description": "Déviation L8 : l'arrêt République direction de Gaillard Fossard non desservi de 8h45 à 15h30. Report : Pont Neuf. Horaires en direct bit.ly/3vsl1Zo",
         "effect": "DETOUR",
         "cause": "CONSTRUCTION",
         "active_periods": [
@@ -28,6 +43,21 @@
         "routes": [
             "6",
             "7"
+        ]
+    },
+    {
+        "title": "L8 – Départ de 17h30 Vétraz Monthoux modifié",
+        "description": "Circulation dense – L8 Départ 17h30 de Vétraz Monthoux annulé, effectue son départ Ville-la-Grand-Eglise à 17h56. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "MODIFIED_SERVICE",
+        "cause": "OTHER_CAUSE",
+        "active_periods": [
+            {
+                "start": 1797007680,
+                "end": 1797012000
+            }
+        ],
+        "routes": [
+            "8"
         ]
     },
     {
@@ -104,6 +134,24 @@
         ],
         "routes": [
             "T2"
+        ]
+    },
+    {
+        "title": "Circulation dense – retard à prévoir 15 min",
+        "description": "Circulation dense – retard dans les deux sens de circulation - ligne T2, 4, 5, 8, retard de 15 min environ. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "SIGNIFICANT_DELAYS",
+        "cause": "OTHER_CAUSE",
+        "active_periods": [
+            {
+                "start": 1797006000,
+                "end": 1797012000
+            }
+        ],
+        "routes": [
+            "T2",
+            "4",
+            "5",
+            "8"
         ]
     },
     {
