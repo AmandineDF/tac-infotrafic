@@ -15,6 +15,21 @@
         ]
     },
     {
+        "title": "T2 du 12 au 15/12 arrêt Gaillard Mairie non desservi",
+        "description": "T2 direction Prés-des-Plans du sam. 12 au mar. 15/12 : arrêt Gaillard Mairie non desservi, report sur Gaillard Église",
+        "effect": "DETOUR",
+        "cause": "CONSTRUCTION",
+        "active_periods": [
+            {
+                "start": 1797033600,
+                "end": 1797374700
+            }
+        ],
+        "routes": [
+            "T2"
+        ]
+    },
+    {
         "title": "Déviation pour travaux – République non desservi",
         "description": "Déviation L8 : l'arrêt République direction de Gaillard Fossard non desservi de 8h45 à 15h30. Report : Pont Neuf. Horaires en direct bit.ly/3vsl1Zo",
         "effect": "DETOUR",
@@ -46,33 +61,18 @@
         ]
     },
     {
-        "title": "L8 – Départ de 17h30 Vétraz Monthoux modifié",
-        "description": "Circulation dense – L8 Départ 17h30 de Vétraz Monthoux annulé, effectue son départ Ville-la-Grand-Eglise à 17h56. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "MODIFIED_SERVICE",
-        "cause": "OTHER_CAUSE",
-        "active_periods": [
-            {
-                "start": 1797007680,
-                "end": 1797012000
-            }
-        ],
-        "routes": [
-            "8"
-        ]
-    },
-    {
-        "title": "Déviation ligne 8  – Arrêt Chatelaine non desservi ",
-        "description": "Déviation ligne 8 Arrêt Chatelaine non desservi en direction de Vetraz Monthoux du 07/12 au 11/12. Arrêt de report : Gaillard Eglise",
+        "title": "T2 dès le 16/12 : Mairie/Église/Fx-Follets non déservis",
+        "description": "T2 direction Gaillard Fossard dès mercredi 16/12 : Gaillard Mairie, Gaillard Église et Feux-Follets non desservis",
         "effect": "DETOUR",
         "cause": "CONSTRUCTION",
         "active_periods": [
             {
-                "start": 1796659800,
-                "end": 1797029100
+                "start": 1797379200,
+                "end": null
             }
         ],
         "routes": [
-            "8"
+            "T2"
         ]
     },
     {
@@ -107,14 +107,14 @@
         ]
     },
     {
-        "title": "Travaux sur la ligne T2 - Arrêt Gaillard Mairie non desservi",
-        "description": "Travaux - Ligne T2, arrêt Gaillard Mairie non desservi dans les deux sens de circulation jusqu'à nouvel avis. Arrêt de report : Feux-Follets.",
+        "title": "T2 du 12 au 15/12: Prévert/Châtelaine/Mairie non desservis",
+        "description": "T2 Direction Gaillard Fossard les 12 au 15/12 : Collège Prévert, Châtelaine, Gaillard Mairie non desservis, report sur Église ou Rue d'Arve",
         "effect": "DETOUR",
         "cause": "CONSTRUCTION",
         "active_periods": [
             {
-                "start": 1788249600,
-                "end": 1797029100
+                "start": 1797033600,
+                "end": 1797374700
             }
         ],
         "routes": [
@@ -122,36 +122,33 @@
         ]
     },
     {
-        "title": "Déviation – Ligne T2",
-        "description": "Déviation Ligne T2 Arrêts Collège Jacques Prévert non desservi en direction de Gaillard Fossard du 07/12 au 11/12. Arrêt de report : Rue d'Arves.",
+        "title": "L8 dir. Vétraz 12 au 15/12 : Châtelaine non desservi",
+        "description": "L8 direction Vétraz-Monthoux du sam. 12 au 15/12 : arrêt Châtelaine non desservi, report Collège Jacques Prévert",
         "effect": "DETOUR",
         "cause": "CONSTRUCTION",
         "active_periods": [
             {
-                "start": 1796613300,
-                "end": 1797029100
+                "start": 1797033600,
+                "end": 1797374700
             }
         ],
         "routes": [
-            "T2"
-        ]
-    },
-    {
-        "title": "Circulation dense – retard à prévoir 15 min",
-        "description": "Circulation dense – retard dans les deux sens de circulation - ligne T2, 4, 5, 8, retard de 15 min environ. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "SIGNIFICANT_DELAYS",
-        "cause": "OTHER_CAUSE",
-        "active_periods": [
-            {
-                "start": 1797006000,
-                "end": 1797012000
-            }
-        ],
-        "routes": [
-            "T2",
-            "4",
-            "5",
             "8"
+        ]
+    },
+    {
+        "title": "T2 dir. Prés-des-Plans dès 16/12 : Mairie non desservi",
+        "description": "T2 direction Prés-des-Plans à partir du mer. 16/12 : l'arrêt Gaillard Mairie non desservi, report Gaillard Église",
+        "effect": "DETOUR",
+        "cause": "CONSTRUCTION",
+        "active_periods": [
+            {
+                "start": 1797379200,
+                "end": null
+            }
+        ],
+        "routes": [
+            "T2"
         ]
     },
     {
@@ -194,21 +191,6 @@
         ],
         "routes": [
             "8"
-        ]
-    },
-    {
-        "title": "Déviation ligne T2",
-        "description": "Déviation ligne T2  Arrêt Chatelaine non desservi en direction de Gaillard Fossard du 07/12 au 11/12. Arrêt de report : Gaillard Eglise",
-        "effect": "DETOUR",
-        "cause": "CONSTRUCTION",
-        "active_periods": [
-            {
-                "start": 1796659500,
-                "end": 1797029100
-            }
-        ],
-        "routes": [
-            "T2"
         ]
     }
 ]
