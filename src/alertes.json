@@ -1,20 +1,5 @@
 [
     {
-        "title": "Déviation L4  – Arrêt Pont d'Etrembières non desservi ",
-        "description": "14/12 : travaux, l'arrêt Pont d'Étrembières non desservi de 13h30 à 15h00. Reports : Lycée Pro ou Maison Blanche. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "DETOUR",
-        "cause": "CONSTRUCTION",
-        "active_periods": [
-            {
-                "start": 1797251400,
-                "end": 1797256800
-            }
-        ],
-        "routes": [
-            "4"
-        ]
-    },
-    {
         "title": "T2 du 12 au 15/12 arrêt Gaillard Mairie non desservi",
         "description": "T2 direction Prés-des-Plans du sam. 12 au mar. 15/12 : arrêt Gaillard Mairie non desservi, report sur Gaillard Église",
         "effect": "DETOUR",
@@ -27,21 +12,6 @@
         ],
         "routes": [
             "T2"
-        ]
-    },
-    {
-        "title": "Déviation pour travaux – République non desservi",
-        "description": "Déviation L8 : l'arrêt République direction de Gaillard Fossard non desservi de 8h45 à 15h30. Report : Pont Neuf. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "DETOUR",
-        "cause": "CONSTRUCTION",
-        "active_periods": [
-            {
-                "start": 1797234300,
-                "end": 1797258600
-            }
-        ],
-        "routes": [
-            "8"
         ]
     },
     {
@@ -92,21 +62,6 @@
         ]
     },
     {
-        "title": "Déviation pour travaux – Ville la Grand Eglise non desservi",
-        "description": "Déviation - T1 le lundi 14/12, l'arrêt Ville la Grand Eglise ne sera pas desservi de 8h45 à 15h30. Arrêt de report : Leon Bourgeois. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "DETOUR",
-        "cause": "CONSTRUCTION",
-        "active_periods": [
-            {
-                "start": 1797234300,
-                "end": 1797258600
-            }
-        ],
-        "routes": [
-            "T1"
-        ]
-    },
-    {
         "title": "T2 du 12 au 15/12: Prévert/Châtelaine/Mairie non desservis",
         "description": "T2 Direction Gaillard Fossard les 12 au 15/12 : Collège Prévert, Châtelaine, Gaillard Mairie non desservis, report sur Église ou Rue d'Arve",
         "effect": "DETOUR",
@@ -130,21 +85,6 @@
             {
                 "start": 1797033600,
                 "end": 1797374700
-            }
-        ],
-        "routes": [
-            "8"
-        ]
-    },
-    {
-        "title": "Incident d'exploitation – retard à prévoir",
-        "description": "Incident d'exploitation – retard L8 départ de Gaillard Fossard de 5h26 départ a 5h38. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "SIGNIFICANT_DELAYS",
-        "cause": "TECHNICAL_PROBLEM",
-        "active_periods": [
-            {
-                "start": 1797223140,
-                "end": 1797229800
             }
         ],
         "routes": [
@@ -190,21 +130,6 @@
             "5",
             "6",
             "7",
-            "8"
-        ]
-    },
-    {
-        "title": "Déviation pour travaux – Ville la Grand Eglise non desservi",
-        "description": "Déviation - L8 le lundi 14/12, l'arrêt Ville la Grand Eglise ne sera pas desservi de 8h45 à 15h30. Arrêt de report : Pont Neuf. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "DETOUR",
-        "cause": "CONSTRUCTION",
-        "active_periods": [
-            {
-                "start": 1797234300,
-                "end": 1797258600
-            }
-        ],
-        "routes": [
             "8"
         ]
     }
