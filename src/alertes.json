@@ -76,21 +76,6 @@
         ]
     },
     {
-        "title": "T1 – Terminus et départ modifié",
-        "description": "Intervention policière – La ligne T1 effectue son terminus et départ a l'arrêt Voiron jusqu'à nouvel ordre. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "MODIFIED_SERVICE",
-        "cause": "OTHER_CAUSE",
-        "active_periods": [
-            {
-                "start": 1797163680,
-                "end": 1797201900
-            }
-        ],
-        "routes": [
-            "T1"
-        ]
-    },
-    {
         "title": "L5-L6 : arrêt Collège La Géline non desservi",
         "description": "L5-L6 : arrêt Collège La Géline non desservi. Report à l'arrêt Chemin des Teppes jusqu'à nouvel ordre. Horaires : bit.ly/3vsl1Zo",
         "effect": "STOP_MOVED",
@@ -145,6 +130,21 @@
             {
                 "start": 1797033600,
                 "end": 1797374700
+            }
+        ],
+        "routes": [
+            "8"
+        ]
+    },
+    {
+        "title": "Incident d'exploitation – retard à prévoir",
+        "description": "Incident d'exploitation – retard L8 départ de Gaillard Fossard de 5h26 départ a 5h38. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "SIGNIFICANT_DELAYS",
+        "cause": "TECHNICAL_PROBLEM",
+        "active_periods": [
+            {
+                "start": 1797223140,
+                "end": 1797229800
             }
         ],
         "routes": [
