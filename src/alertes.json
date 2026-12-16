@@ -47,18 +47,18 @@
         ]
     },
     {
-        "title": "{Motif} – Terminus modifié",
-        "description": "Erreur d'itinéraire – ligne T2 - La course de 7h de Prés-des-Plans ne desservira pas les arrêts Collège Jacques Prévert et Châtelaine.",
-        "effect": "MODIFIED_SERVICE",
+        "title": "Ligne S11- reprise de l’itinéraire initial dès le 17/12/202",
+        "description": "Ligne S11 - Reprise de l’itinéraire initial, les arrêts Boulodrome et Pas de l'Échelle sont de nouveau desservis dès le jeudi 17 décembre.",
+        "effect": "ADDITIONAL_SERVICE",
         "cause": "OTHER_CAUSE",
         "active_periods": [
             {
-                "start": 1797403080,
-                "end": 1797408000
+                "start": 1797441900,
+                "end": 1797526800
             }
         ],
         "routes": [
-            "T2"
+            "S11"
         ]
     },
     {
@@ -70,21 +70,6 @@
             {
                 "start": 1797379200,
                 "end": null
-            }
-        ],
-        "routes": [
-            "T2"
-        ]
-    },
-    {
-        "title": "Erreur d'itinéraire – Parcours modifié",
-        "description": "Erreur d'itinéraire - Ligne T2 - Course de 8h04 Les arrêts Collège Jacques P. et Châtelaine se seront pas desservis. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "MODIFIED_SERVICE",
-        "cause": "OTHER_CAUSE",
-        "active_periods": [
-            {
-                "start": 1797406740,
-                "end": 1797413400
             }
         ],
         "routes": [
