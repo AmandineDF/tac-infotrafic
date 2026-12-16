@@ -1,20 +1,5 @@
 [
     {
-        "title": "T2 du 12 au 15/12 arrêt Gaillard Mairie non desservi",
-        "description": "T2 direction Prés-des-Plans du sam. 12 au mar. 15/12 : arrêt Gaillard Mairie non desservi, report sur Gaillard Église",
-        "effect": "DETOUR",
-        "cause": "CONSTRUCTION",
-        "active_periods": [
-            {
-                "start": 1797033600,
-                "end": 1797374700
-            }
-        ],
-        "routes": [
-            "T2"
-        ]
-    },
-    {
         "title": "Arrêt Jean Monnet P+R déplacé.",
         "description": "Ligne 6 dir. Rte de Lucinges et 7 dir. Perrier-Aubrac : La montée et la dépose se fera à l'arrêt situé devant le Lycée. Jusqu'à nouvel avis.",
         "effect": "STOP_MOVED",
@@ -62,33 +47,18 @@
         ]
     },
     {
-        "title": "T2 du 12 au 15/12: Prévert/Châtelaine/Mairie non desservis",
-        "description": "T2 Direction Gaillard Fossard les 12 au 15/12 : Collège Prévert, Châtelaine, Gaillard Mairie non desservis, report sur Église ou Rue d'Arve",
-        "effect": "DETOUR",
-        "cause": "CONSTRUCTION",
+        "title": "{Motif} – Terminus modifié",
+        "description": "Erreur d'itinéraire – ligne T2 - La course de 7h de Prés-des-Plans ne desservira pas les arrêts Collège Jacques Prévert et Châtelaine.",
+        "effect": "MODIFIED_SERVICE",
+        "cause": "OTHER_CAUSE",
         "active_periods": [
             {
-                "start": 1797033600,
-                "end": 1797374700
+                "start": 1797403080,
+                "end": 1797408000
             }
         ],
         "routes": [
             "T2"
-        ]
-    },
-    {
-        "title": "L8 dir. Vétraz 12 au 15/12 : Châtelaine non desservi",
-        "description": "L8 direction Vétraz-Monthoux du sam. 12 au 15/12 : arrêt Châtelaine non desservi, report Collège Jacques Prévert",
-        "effect": "DETOUR",
-        "cause": "CONSTRUCTION",
-        "active_periods": [
-            {
-                "start": 1797033600,
-                "end": 1797374700
-            }
-        ],
-        "routes": [
-            "8"
         ]
     },
     {
@@ -100,6 +70,21 @@
             {
                 "start": 1797379200,
                 "end": null
+            }
+        ],
+        "routes": [
+            "T2"
+        ]
+    },
+    {
+        "title": "Erreur d'itinéraire – Parcours modifié",
+        "description": "Erreur d'itinéraire - Ligne T2 - Course de 8h04 Les arrêts Collège Jacques P. et Châtelaine se seront pas desservis. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "MODIFIED_SERVICE",
+        "cause": "OTHER_CAUSE",
+        "active_periods": [
+            {
+                "start": 1797406740,
+                "end": 1797413400
             }
         ],
         "routes": [
