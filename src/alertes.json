@@ -16,21 +16,6 @@
         ]
     },
     {
-        "title": "Circulation dense - course limité ",
-        "description": "Circulation dense - ligne 8 - la course de 17h30 au départ de Vetraz-Monthoux effectuera son terminus à l’arrêt La Paix.",
-        "effect": "SIGNIFICANT_DELAYS",
-        "cause": "UNKNOWN_CAUSE",
-        "active_periods": [
-            {
-                "start": 1797529380,
-                "end": 1797536700
-            }
-        ],
-        "routes": [
-            "8"
-        ]
-    },
-    {
         "title": "T2 dès le 16/12 : Mairie/Église/Fx-Follets non déservis",
         "description": "T2 direction Gaillard Fossard dès mercredi 16/12 : Gaillard Mairie, Gaillard Église et Feux-Follets non desservis",
         "effect": "DETOUR",
@@ -62,36 +47,6 @@
         ]
     },
     {
-        "title": "Circulation dense - course limitée ",
-        "description": "Circulation dense - ligne 8 - la course de 18h25 au départ de Gaillard Fossard effectuera son départ à l’arrêt La Paix à 18h36.",
-        "effect": "REDUCED_SERVICE",
-        "cause": "UNKNOWN_CAUSE",
-        "active_periods": [
-            {
-                "start": 1797529500,
-                "end": 1797536700
-            }
-        ],
-        "routes": [
-            "8"
-        ]
-    },
-    {
-        "title": "Circulation dense - service réduit ",
-        "description": "Circulation dense - ligne 5 - la course de 18h15 au départ de Bonne Centre effectuera son terminus à Gare Annemasse.",
-        "effect": "MODIFIED_SERVICE",
-        "cause": "OTHER_CAUSE",
-        "active_periods": [
-            {
-                "start": 1797527640,
-                "end": 1797534000
-            }
-        ],
-        "routes": [
-            "5"
-        ]
-    },
-    {
         "title": "T2 dir. Prés-des-Plans dès 16/12 : Mairie non desservi",
         "description": "T2 direction Prés-des-Plans à partir du mer. 16/12 : l'arrêt Gaillard Mairie non desservi, report Gaillard Église",
         "effect": "DETOUR",
@@ -104,21 +59,6 @@
         ],
         "routes": [
             "T2"
-        ]
-    },
-    {
-        "title": "Incident d'exploitation – retard à prévoir",
-        "description": "Incident d'exploitation - Ligne 4 - La course de 16h35 au départ de Jean Monnet P+R effectue son départ de Place des Marchés à 16h44.",
-        "effect": "MODIFIED_SERVICE",
-        "cause": "OTHER_CAUSE",
-        "active_periods": [
-            {
-                "start": 1797522360,
-                "end": 1797534000
-            }
-        ],
-        "routes": [
-            "4"
         ]
     },
     {
