@@ -77,21 +77,6 @@
         ]
     },
     {
-        "title": "Circulation dense – Course de Prés-des-P. limitée",
-        "description": "Circulation dense - Course de 17h31 de Prés-des-Plans effectue son terminus a Martinet. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "REDUCED_SERVICE",
-        "cause": "OTHER_CAUSE",
-        "active_periods": [
-            {
-                "start": 1797614580,
-                "end": 1797622200
-            }
-        ],
-        "routes": [
-            "T2"
-        ]
-    },
-    {
         "title": "Manifestation - Arrêts non desservis le samedi 19/12",
         "description": "Manifestation - Ligne T1, les arrêts Lycée des Glières, Verdun, Léman et Jean Monnet P+R ne seront pas desservis ce samedi 19/12 à partir de 17h.",
         "effect": "REDUCED_SERVICE",
