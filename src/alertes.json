@@ -149,21 +149,6 @@
         ]
     },
     {
-        "title": "Incident technique - Terminus modifié",
-        "description": "Incident technique - ligne T1 - Départ 17h15 de Altea P+R effectue son terminus à l'arrêt Ville-la-Grand Église. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "MODIFIED_SERVICE",
-        "cause": "TECHNICAL_PROBLEM",
-        "active_periods": [
-            {
-                "start": 1797698160,
-                "end": 1797706800
-            }
-        ],
-        "routes": [
-            "T1"
-        ]
-    },
-    {
         "title": "Manifestation - Arrêts non desservis ce samedi 19/12",
         "description": "Manifestation - Ligne 8, les arrêts Europe et Jean Monnet P+R ne seront pas desservis ce samedi 19/12 à partir de 17h.",
         "effect": "REDUCED_SERVICE",
