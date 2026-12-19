@@ -92,21 +92,6 @@
         ]
     },
     {
-        "title": "Incident d'exploitation – retard à prévoir",
-        "description": "Incident d'exploitation – ligne 5 - retard de 15 min sur la course de 14h05 de Gare Annemasse. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "SIGNIFICANT_DELAYS",
-        "cause": "OTHER_CAUSE",
-        "active_periods": [
-            {
-                "start": 1797685320,
-                "end": 1797692400
-            }
-        ],
-        "routes": [
-            "5"
-        ]
-    },
-    {
         "title": "T2 dir. Prés-des-Plans dès 16/12 : Mairie non desservi",
         "description": "T2 direction Prés-des-Plans à partir du mer. 16/12 : l'arrêt Gaillard Mairie non desservi, report Gaillard Église",
         "effect": "DETOUR",
@@ -161,6 +146,21 @@
             "6",
             "7",
             "8"
+        ]
+    },
+    {
+        "title": "Incident technique - Terminus modifié",
+        "description": "Incident technique - ligne T1 - Départ 17h15 de Altea P+R effectue son terminus à l'arrêt Ville-la-Grand Église. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "MODIFIED_SERVICE",
+        "cause": "TECHNICAL_PROBLEM",
+        "active_periods": [
+            {
+                "start": 1797698160,
+                "end": 1797706800
+            }
+        ],
+        "routes": [
+            "T1"
         ]
     },
     {
