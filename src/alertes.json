@@ -1,20 +1,5 @@
 [
     {
-        "title": "Manifestation - Arrêts non desservis le samedi 19/12",
-        "description": "Manifestation - L6, Arrêts Collonges-Marronniers, Nous-Aussi, Europe, Jean Monnet, Livron De Gaulle, Dusonchet, P.-Aubrac non desservis le 19/12 dès 17h",
-        "effect": "REDUCED_SERVICE",
-        "cause": "DEMONSTRATION",
-        "active_periods": [
-            {
-                "start": 1797696000,
-                "end": 1797720300
-            }
-        ],
-        "routes": [
-            "6"
-        ]
-    },
-    {
         "title": "Arrêt Jean Monnet P+R déplacé.",
         "description": "Ligne 6 dir. Rte de Lucinges et 7 dir. Perrier-Aubrac : La montée et la dépose se fera à l'arrêt situé devant le Lycée. Jusqu'à nouvel avis.",
         "effect": "STOP_MOVED",
@@ -62,36 +47,6 @@
         ]
     },
     {
-        "title": "Manifestation - Arrêts non desservis le samedi 19/12",
-        "description": "Manifestation - Ligne 7, les arrêts Livron De Gaulle, Jean Monnet P+R, Léman, Verdun et Perrier-Aubrac ne seront pas desservis le 19/12 à partir de 17h.",
-        "effect": "REDUCED_SERVICE",
-        "cause": "DEMONSTRATION",
-        "active_periods": [
-            {
-                "start": 1797696000,
-                "end": 1797720300
-            }
-        ],
-        "routes": [
-            "7"
-        ]
-    },
-    {
-        "title": "Manifestation - Arrêts non desservis le samedi 19/12",
-        "description": "Manifestation - Ligne T1, les arrêts Lycée des Glières, Verdun, Léman et Jean Monnet P+R ne seront pas desservis ce samedi 19/12 à partir de 17h.",
-        "effect": "REDUCED_SERVICE",
-        "cause": "DEMONSTRATION",
-        "active_periods": [
-            {
-                "start": 1797696000,
-                "end": 1797720300
-            }
-        ],
-        "routes": [
-            "T1"
-        ]
-    },
-    {
         "title": "T2 dir. Prés-des-Plans dès 16/12 : Mairie non desservi",
         "description": "T2 direction Prés-des-Plans à partir du mer. 16/12 : l'arrêt Gaillard Mairie non desservi, report Gaillard Église",
         "effect": "DETOUR",
@@ -104,21 +59,6 @@
         ],
         "routes": [
             "T2"
-        ]
-    },
-    {
-        "title": "Manifestation - Arrêt H. Barbusse non desservi samedi 19/12 ",
-        "description": "Manifestation - Ligne 5, l'arrêt Henri Barbusse ne sera pas desservi ce samedi 19/12 à partir de 14h.",
-        "effect": "REDUCED_SERVICE",
-        "cause": "DEMONSTRATION",
-        "active_periods": [
-            {
-                "start": 1797685200,
-                "end": 1797720300
-            }
-        ],
-        "routes": [
-            "5"
         ]
     },
     {
@@ -145,21 +85,6 @@
             "5",
             "6",
             "7",
-            "8"
-        ]
-    },
-    {
-        "title": "Manifestation - Arrêts non desservis ce samedi 19/12",
-        "description": "Manifestation - Ligne 8, les arrêts Europe et Jean Monnet P+R ne seront pas desservis ce samedi 19/12 à partir de 17h.",
-        "effect": "REDUCED_SERVICE",
-        "cause": "DEMONSTRATION",
-        "active_periods": [
-            {
-                "start": 1797696000,
-                "end": 1797720300
-            }
-        ],
-        "routes": [
             "8"
         ]
     }
