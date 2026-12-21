@@ -21,21 +21,6 @@
         ]
     },
     {
-        "title": "Incident technique – Départ modifié",
-        "description": "Incident technique – ligne 8 depart 12h12 Vétraz-Monthoux effectue son départ à l'arrêt à Jean Monnet P+R à 12h17. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "MODIFIED_SERVICE",
-        "cause": "TECHNICAL_PROBLEM",
-        "active_periods": [
-            {
-                "start": 1797851820,
-                "end": 1797858900
-            }
-        ],
-        "routes": [
-            "8"
-        ]
-    },
-    {
         "title": "Arrêt Jean Monnet P+R déplacé.",
         "description": "Ligne 6 dir. Rte de Lucinges et 7 dir. Perrier-Aubrac : La montée et la dépose se fera à l'arrêt situé devant le Lycée. Jusqu'à nouvel avis.",
         "effect": "STOP_MOVED",
@@ -122,21 +107,6 @@
             "6",
             "7",
             "8"
-        ]
-    },
-    {
-        "title": "Incident d'exploitation – retard à prévoir",
-        "description": "Incident d'exploitation – Ligne T1 au départ de Jean Monnet P+R à 11h34, 15 min de retard. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "SIGNIFICANT_DELAYS",
-        "cause": "TECHNICAL_PROBLEM",
-        "active_periods": [
-            {
-                "start": 1797849900,
-                "end": 1797857100
-            }
-        ],
-        "routes": [
-            "T1"
         ]
     }
 ]
