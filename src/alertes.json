@@ -68,21 +68,6 @@
         ]
     },
     {
-        "title": "Incident d'exploitation – Ligne T1 Retard à prévoir",
-        "description": "Incident d'exploitation – Ligne T1 Direction Voirons retard à prévoir. Horaires en direct bit.ly/3vsl1Zo",
-        "effect": "SIGNIFICANT_DELAYS",
-        "cause": "TECHNICAL_PROBLEM",
-        "active_periods": [
-            {
-                "start": 1798214700,
-                "end": 1798218900
-            }
-        ],
-        "routes": [
-            "T1"
-        ]
-    },
-    {
         "title": "T2 dir. Prés-des-Plans dès 16/12 : Mairie non desservi",
         "description": "T2 direction Prés-des-Plans à partir du mer. 16/12 : l'arrêt Gaillard Mairie non desservi, report Gaillard Église",
         "effect": "DETOUR",
