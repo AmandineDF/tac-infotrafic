@@ -108,5 +108,32 @@
             "7",
             "8"
         ]
+    },
+    {
+        "title": "Jour férié – le 25/12/26 🎄",
+        "description": "Jour férié – le 25/12/26, seules les lignes T1, T2, 4, TAD CHAL ainsi que le tramway 17 circuleront. Préparez votre itinéraire bit.ly/3vsl1Zo. Nous vous souhaitons de joyeuses fêtes ! 🎄",
+        "effect": "REDUCED_SERVICE",
+        "cause": "HOLIDAY",
+        "active_periods": [
+            {
+                "start": 1798171200,
+                "end": 1798238700
+            }
+        ],
+        "routes": [
+            "S11",
+            "S31",
+            "S32",
+            "S41",
+            "S42",
+            "S43",
+            "T1",
+            "T2",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+        ]
     }
 ]
