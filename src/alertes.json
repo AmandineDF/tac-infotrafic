@@ -68,6 +68,21 @@
         ]
     },
     {
+        "title": "Incident d'exploitation – Arrêt non desservi ",
+        "description": "Incident d'exploitation – Ligne 4, départ de Annemasse Gare à 16h45, arrêt Centre de Convention non desservi. Horaires en direct bit.ly/3vsl1Zo",
+        "effect": "REDUCED_SERVICE",
+        "cause": "OTHER_CAUSE",
+        "active_periods": [
+            {
+                "start": 1798562100,
+                "end": 1798569900
+            }
+        ],
+        "routes": [
+            "4"
+        ]
+    },
+    {
         "title": "T2 dir. Prés-des-Plans dès 16/12 : Mairie non desservi",
         "description": "T2 direction Prés-des-Plans à partir du mer. 16/12 : l'arrêt Gaillard Mairie non desservi, report Gaillard Église",
         "effect": "DETOUR",
