@@ -68,7 +68,7 @@
         ]
     },
     {
-        "title": "Jour de l'an, le 1/02/2027 - Horaires jour férié",
+        "title": "Jour de l'an, le 1/01/2027 - Horaires jour férié",
         "description": "Jour de l'an - Le vendredi 01/01, seules les lignes T1, T2, TAD CHAL et le tramway 17 circuleront. Bon réveillon sur le réseau TAC Mobilités !",
         "effect": "REDUCED_SERVICE",
         "cause": "HOLIDAY",
