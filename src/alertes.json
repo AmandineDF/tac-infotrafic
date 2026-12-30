@@ -68,6 +68,27 @@
         ]
     },
     {
+        "title": "Jour de l'an, le 1/02/2027 - Horaires jour férié",
+        "description": "Jour de l'an - Le vendredi 01/01, seules les lignes T1, T2, TAD CHAL et le tramway 17 circuleront. Bon réveillon sur le réseau TAC Mobilités !",
+        "effect": "REDUCED_SERVICE",
+        "cause": "HOLIDAY",
+        "active_periods": [
+            {
+                "start": 1798774200,
+                "end": 1798843500
+            }
+        ],
+        "routes": [
+            "T1",
+            "T2",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+        ]
+    },
+    {
         "title": "T2 dir. Prés-des-Plans dès 16/12 : Mairie non desservi",
         "description": "T2 direction Prés-des-Plans à partir du mer. 16/12 : l'arrêt Gaillard Mairie non desservi, report Gaillard Église",
         "effect": "DETOUR",
