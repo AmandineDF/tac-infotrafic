@@ -129,5 +129,20 @@
             "7",
             "8"
         ]
+    },
+    {
+        "title": "Incident d'exploitation – Arrêts non desservis",
+        "description": "Incident d'exploitation – Ligne 6, départ de 7h05 à Perrier-Aubrac, arrêts de Cranves-Sales Mairie à Route de Lucinges non desservis. ",
+        "effect": "REDUCED_SERVICE",
+        "cause": "TECHNICAL_PROBLEM",
+        "active_periods": [
+            {
+                "start": 1798700820,
+                "end": 1798709400
+            }
+        ],
+        "routes": [
+            "6"
+        ]
     }
 ]
