@@ -102,47 +102,5 @@
         "routes": [
             "T2"
         ]
-    },
-    {
-        "title": "Incident technique – TAD-TPMR",
-        "description": "TAD-TPMR : Suite à un incident informatique, la prise de réservation est impossible jusqu'à nouvel ordre sur tous nos canaux. Plus d'infos à venir.",
-        "effect": "REDUCED_SERVICE",
-        "cause": "TECHNICAL_PROBLEM",
-        "active_periods": [
-            {
-                "start": 1796926860,
-                "end": null
-            }
-        ],
-        "routes": [
-            "S11",
-            "S31",
-            "S32",
-            "S41",
-            "S42",
-            "S43",
-            "T1",
-            "T2",
-            "4",
-            "5",
-            "6",
-            "7",
-            "8"
-        ]
-    },
-    {
-        "title": "Incident d'exploitation – Arrêts non desservis",
-        "description": "Incident d'exploitation – Ligne 6, départ de 7h05 à Perrier-Aubrac, arrêts de Cranves-Sales Mairie à Route de Lucinges non desservis. ",
-        "effect": "REDUCED_SERVICE",
-        "cause": "TECHNICAL_PROBLEM",
-        "active_periods": [
-            {
-                "start": 1798700820,
-                "end": 1798709400
-            }
-        ],
-        "routes": [
-            "6"
-        ]
     }
 ]
