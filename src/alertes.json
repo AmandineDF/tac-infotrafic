@@ -1,26 +1,5 @@
 [
     {
-        "title": "Horaires vacances scolaires",
-        "description": "Vacances scolaires - Les bus circulent aux horaires vacances scolaires jusqu'au jeudi 31 décembre 2026. Joyeuses fêtes sur le réseau TAC Mobilités !",
-        "effect": "MODIFIED_SERVICE",
-        "cause": "HOLIDAY",
-        "active_periods": [
-            {
-                "start": 1797841500,
-                "end": 1798757100
-            }
-        ],
-        "routes": [
-            "T1",
-            "T2",
-            "4",
-            "5",
-            "6",
-            "7",
-            "8"
-        ]
-    },
-    {
         "title": "Arrêt Jean Monnet P+R déplacé.",
         "description": "Ligne 6 dir. Rte de Lucinges et 7 dir. Perrier-Aubrac : La montée et la dépose se fera à l'arrêt situé devant le Lycée. Jusqu'à nouvel avis.",
         "effect": "STOP_MOVED",
