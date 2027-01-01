@@ -81,5 +81,32 @@
         "routes": [
             "T2"
         ]
+    },
+    {
+        "title": "Jour férié – Le 01/01/27 🌟",
+        "description": "Jour férié – Le 01/01/27 seules les lignes T1, T2, 4, TAD CHAL, ainsi que le tramway 17 circuleront. Préparez votre itinéraire bit.ly/3vsl1Zo Nous vous souhaitons de joyeuses fêtes ! 🌟",
+        "effect": "REDUCED_SERVICE",
+        "cause": "HOLIDAY",
+        "active_periods": [
+            {
+                "start": 1796097600,
+                "end": 1798843500
+            }
+        ],
+        "routes": [
+            "S11",
+            "S31",
+            "S32",
+            "S41",
+            "S42",
+            "S43",
+            "T1",
+            "T2",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+        ]
     }
 ]
